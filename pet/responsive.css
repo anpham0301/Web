@@ -1,0 +1,50 @@
+@media (max-width: 991.98px) {
+	.banner {
+		height: 60vh;
+	}
+	.filter {
+		margin: 24px 0 8px;
+	}
+	.product-list {
+		grid-template-columns: 50% 50%;
+		column-gap: 24px;
+	}
+}
+@media (max-width: 767.98px) {
+	.html-margin-bottom {
+		width: 100%;
+		height: var(--navbar-height);
+	}
+
+	.banner {
+		height: 50vh;
+	}
+	.product-list {
+		grid-template-columns: 100%;
+		column-gap: 0;
+	}
+	.not-found .not-found-icon {
+		border: 28px solid var(--bs-danger);
+	}
+	.not-found span {
+		font-weight: 700;
+		font-size: 120px;
+	}
+	.not-found h1 {
+		font-weight: 700;
+		font-size: 16px;
+	}
+}
+@media (max-width: 575.98px) {
+	.body-wrapper {
+		padding: 48px 24px 0;
+	}
+	.page-item {
+		margin: 0 4px;
+	}
+	.page-item button {
+		width: 32px;
+		height: 32px;
+		line-height: 32px;
+	}
+}

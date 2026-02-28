@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>TARE Home</title>
+		<link
+			rel="icon"
+			type="image/x-icon"
+			href="/logos/circle-shape/svg/favicon.ico"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://meyerweb.com/eric/tools/css/reset/reset200802.css"
+		/>
+		<link rel="stylesheet" href="/bootstrap-5.3.0/css/bootstrap.min.css" />
+		<script src="/bootstrap-5.3.0/js/bootstrap.bundle.min.js"></script>
+		<script
+			src="https://kit.fontawesome.com/b63f03b96d.js"
+			crossorigin="anonymous"
+		></script>
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,200,0,0"
+		/>
+		<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;500;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/component/navbar/navbar.css" />
+		<link rel="stylesheet" href="/component/cart/cart.css" />
+		<link rel="stylesheet" href="/component/footer/footer.css" />
+		<link rel="stylesheet" href="./home.css" />
+		<link rel="stylesheet" href="./responsive.css" />
+	</head>
+	<body>
+		<nav class="navbar">
+			<a href="/home/home.html">
+				<img
+					src="/logos/line-shape/png/logo-black-transparent.png"
+					alt=""
+					id="navbar-logo"
+				/>
+			</a>
+			<div>
+				<button class="nav-icon">
+					<span class="material-symbols-outlined"> menu </span>
+				</button>
+				<ul class="navbar-list">
+					<li class="navbar-item">
+						<a
+							href=""
+							style="
+								color: var(--primary-color);
+								border-top: 2px solid var(--primary-color);
+							"
+							>Trang chủ</a
+						>
+					</li>
+					<li class="navbar-item">
+						<a href="/pet/pet.html">Thú cưng</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/food/food.html">Thức ăn</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/medical/medical.html">Y tế</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/accessory/accessory.html">Phụ kiện</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/guide/guide.html">Hướng dẫn</a>
+					</li>
+					<div class="navbar-list-after"></div>
+				</ul>
+				<div class="cart">
+					<button class="cart-icon">
+						<span class="material-symbols-outlined">
+							shopping_bag
+						</span>
+					</button>
+					<span class="cart-number">0</span>
+				</div>
+				<div class="searchbar">
+					<button class="search-icon--minimized">
+						<span class="material-symbols-outlined"> search </span>
+					</button>
+					<div class="search-popup">
+						<input
+							type="text"
+							name="search-field"
+							id="search-field"
+							placeholder="Search..."
+							autocomplete="off"
+						/>
+						<button class="clear-icon">
+							<span class="material-symbols-outlined">
+								close
+							</span>
+						</button>
+						<button class="search-icon--maximized">
+							<span class="material-symbols-outlined">
+								search
+							</span>
+						</button>
+					</div>
+					<div class="search-after"></div>
+				</div>
+			</div>
+		</nav>
+		<div class="cart-popup">
+			<div class="cart-header">
+				<h1 class="cart__title">GIỎ HÀNG</h1>
+				<p class="cart__total-amount">0 sản phẩm</p>
+				<button class="cart-close">
+					<span class="material-symbols-outlined"> close </span>
+				</button>
+			</div>
+			<div class="bn-wrapper">
+				<img
+					src="/home/imgs/absolutes/snake.jpg"
+					alt=""
+					class="bn-img"
+				/>
+				<div class="bn-content">
+					<h2 class="bn-name">Mèo Anh Lông Ngắn</h2>
+					<p class="bn-region">China</p>
+					<h3 class="bn-price">12.000.000</h3>
+					<div class="bn-quantity">
+						<button class="bn-down">
+							<span class="material-symbols-outlined">
+								remove
+							</span>
+						</button>
+						<input
+							type="number"
+							name="bn-display"
+							min="1"
+							max="99"
+							value="1"
+						/>
+						<button class="bn-up">
+							<span class="material-symbols-outlined"> add </span>
+						</button>
+					</div>
+					<p class="bn-description">
+						Chào mừng đến với TARE - nơi bạn tìm thấy những sản phẩm
+						thú cưng sống trên cạn và dễ nuôi. Chúng tôi cam kết
+						mang đến cho bạn những sản phẩm chất lượng và đáng tin
+						cậy để tạo nên một môi trường hạnh phúc cho thú cưng của
+						bạn. Ghé thăm website của chúng tôi ngay hôm nay và khám
+						phá sự đa dạng của chúng tôi! Chào mừng đến với TARE -
+						nơi bạn tìm thấy những sản phẩm thú cưng sống trên cạn
+						và dễ nuôi. Chúng tôi cam kết mang đến cho bạn những sản
+						phẩm chất lượng và đáng tin cậy để tạo nên một môi
+						trường hạnh phúc cho thú cưng của bạn. Ghé thăm website
+						của chúng tôi ngay hôm nay và khám phá sự đa dạng của
+						chúng tôi! Chào mừng đến với TARE - nơi bạn tìm thấy
+						những sản phẩm thú cưng sống trên cạn và dễ nuôi. Chúng
+						tôi cam kết mang đến cho bạn những sản phẩm chất lượng
+						và đáng tin cậy để tạo nên một môi trường hạnh phúc cho
+						thú cưng của bạn. Ghé thăm website của chúng tôi ngay
+						hôm nay và khám phá sự đa dạng của chúng tôi!Chào mừng
+						đến với TARE - nơi bạn tìm thấy những sản phẩm thú cưng
+						sống trên cạn và dễ nuôi. Chúng tôi cam kết mang đến cho
+						bạn những sản phẩm chất lượng và đáng tin cậy để tạo nên
+						một môi trường hạnh phúc cho thú cưng của bạn. Ghé thăm
+						website của chúng tôi ngay hôm nay và khám phá sự đa
+						dạng của chúng tôi!
+					</p>
+				</div>
+			</div>
+			<ul class="cart__list"></ul>
+			<form class="info-form">
+				<label for="name-input">Họ và Tên</label
+				><input type="text" name="name-input" required />
+
+				<label for="phone-input">Số điện thoại</label
+				><input type="number" name="phone-input" required />
+
+				<label for="address-select">Tỉnh thành</label
+				><select name="address-select"></select>
+
+				<label for="address-input">Địa chỉ cụ thể</label
+				><input type="text" name="address-input" required />
+			</form>
+			<div class="buy-successfully">
+				<div class="success-wrapper">
+					<span class="material-symbols-outlined"> task_alt </span>
+				</div>
+				<h3>ĐẶT HÀNG THÀNH CÔNG</h3>
+			</div>
+			<div class="cart-footer">
+				<div class="cart__price">
+					<span class="cart__ship-cost">Phí vận chuyển: 0</span>
+					<span class="cart__total-price" aria-valuenow="0"
+						>Tổng: 0 VNĐ</span
+					>
+				</div>
+				<button class="cart-buy-button" value="list">MUA NGAY</button>
+			</div>
+		</div>
+		<!-- body -->
+		<div class="wrapper">
+			<div class="shop-introduce-wrapper">
+				<div class="shop-introduce" data-aos="fade-right">
+					<div class="shop-introduce__logo"></div>
+					<p class="shop-introduce__text">
+						Chào mừng đến với TARE - nơi bạn tìm thấy những sản phẩm
+						thú cưng sống trên cạn và dễ nuôi. Chúng tôi cam kết
+						mang đến cho bạn những sản phẩm chất lượng và đáng tin
+						cậy để tạo nên một môi trường hạnh phúc cho thú cưng của
+						bạn. Ghé thăm website của chúng tôi ngay hôm nay và khám
+						phá sự đa dạng của chúng tôi!
+					</p>
+					<button class="shop-introduce__explore">
+						KHÁM PHÁ NGAY
+					</button>
+				</div>
+				<div class="shop-introduce-image" data-aos="fade-left"></div>
+			</div>
+			<div class="pcs-wrapper--left" data-aos="fade-left">
+				<div class="pcs-image">
+					<img src="./imgs/absolutes/beetle.png" alt="" />
+				</div>
+
+				<div class="pcs-content">
+					<h1 class="pcs-title">Chân khớp</h1>
+					<p class="pcs-text">
+						<b>Động vật Chân khớp</b> hay
+						<b>Động vật Chân đốt</b> là những động vật không có
+						xương sống, có một bộ xương ngoài, một cơ thể chia đốt
+						và những đốt phụ, thuộc Ngành Chân khớp. Chúng có kích
+						thước từ rất nhỏ như sinh vật phù du cho đến chiều dài
+						vài mét.
+
+						<br />
+						Ước tính có khoảng 1.170.000 loài động vật chân khớp đã
+						được miêu tả, và chúng chiếm hơn 80% tất cả các loài
+						động vật còn sống đã được biết đến. Chúng là các sinh
+						vật quan trọng trong các hệ sinh thái biển, nước ngọt,
+						đất liền và trong không khí, và là một trong hai nhóm
+						động vật chính đã thích nghi trong các môi trường khô.
+						<br />
+						Một phân nhóm động vật chân khớp là côn trùng, đây là
+						nhóm có nhiều loài nhất trong tất cả các hệ sinh thái
+						trên cạn và nước ngọt.
+						<br />Ví dụ: Nhện, ong, bọ cạp, cua,...
+					</p>
+					<button class="view-more">Xem Thêm...</button>
+					<button class="pcs-explore">Tìm hiểu</button>
+				</div>
+			</div>
+			<div class="pcs-wrapper--right" data-aos="fade-right">
+				<div class="pcs-image">
+					<img src="./imgs/absolutes/snake.jpg" alt="" />
+				</div>
+				<div class="pcs-content">
+					<h1 class="pcs-title">Bò sát</h1>
+					<p class="pcs-text">
+						Động vật bò sát là các động vật bốn chân có màng ối
+						(nghĩa là các phôi thai được bao bọc trong màng ối)
+						thuộc Lớp Bò sát (Reptilia).
+						<br />
+						Lớp Thú và Lớp chim (2 nhánh lớn trong các loài động vật
+						có xương sống) đều đã tiến hóa từ tổ tiên là bò sát.
+						Trong đó, lớp Thú tiến hóa từ một loài bò sát cổ thuộc
+						Bộ Cung thú - nhóm Synapsida (Mặt thú) sống cách đây
+						khoảng 230 triệu năm, còn lớp chim tiến hóa từ một loài
+						khủng long ăn thịt nhỏ sống cách đây khoảng 160 triệu
+						năm.
+						<br />
+						Ngoại trừ một số ít thành viên trong bộ Rùa
+						(Testudines), thì tất cả các loài bò sát đều có vảy che
+						phủ. Phần lớn các loài bò sát là động vật đẻ trứng. Tuy
+						nhiên, nhiều loài trong nhóm Squamata lại có khả năng
+						sinh ra con non.
+						<br />Ví dụ: Rắn, cá sấu, tắc kè,...
+					</p>
+					<button class="view-more">Xem Thêm...</button>
+					<button class="pcs-explore">Tìm hiểu</button>
+				</div>
+			</div>
+			<div class="pcs-wrapper--left" data-aos="fade-left">
+				<div class="pcs-image">
+					<img src="./imgs/absolutes/frog.jpg" alt="" />
+				</div>
+				<div class="pcs-content">
+					<h1 class="pcs-title">Lưỡng cư</h1>
+					<p class="pcs-text">
+						Động vật lưỡng cư có danh pháp khoa học là Amphibiam, là
+						một lớp động vật có xương sống máu lạnh. Tất cả các loài
+						lưỡng cư hiện đại đều là phân nhánh Lissamphibia của
+						nhóm lớn Amphibiam này. Động vật lưỡng cư phải trải qua
+						quá trình biến thái từ ấu trùng sống dưới nước tới dạng
+						trưởng thành có phổi thở không khí, mặc dù vài loài đã
+						phát triển qua nhiều giai đoạn khác nhau để bảo vệ hoặc
+						bỏ qua giai đoạn ấu trùng ở trong nước dễ gặp nguy
+						hiểm.Da được dùng như cơ quan hô hấp phụ, một số loài kỳ
+						giông và ếch thiếu phổi thì hô hấp sẽ phụ thuộc hoàn
+						toàn vào da. Động vật lưỡng cư có hình dánh giống bò
+						sát, nhưng bò sát cùng với chim và động vật có vú là các
+						loài động vật có màng ối và không cần có nước để sinh
+						sản.
+						<br />
+						Lưỡng cư là những độc vật có xương sống có cấu tạo thích
+						nghi với đời sống vừa ở nước vừa ở cạn: Da trần và ẩm
+						ướt, di chuyển bằng bốn chi, Hô hấp bằng phổi và da, Có
+						2 vòng tuần hoàn, tim 3 ngăn, tâm thất chứa máu pha, Là
+						động vật biến nhiệt, Sinh sản trong môi trường nước, thụ
+						tinh ngoài, nòng nọc phát triển qua biến thái.
+						<br />Ví dụ: Ếch, cóc, giun...
+					</p>
+					<button class="view-more">Xem Thêm...</button>
+					<button class="pcs-explore">Tìm hiểu</button>
+				</div>
+			</div>
+			<div class="pcs-wrapper--right" data-aos="fade-right">
+				<div class="pcs-image">
+					<img src="./imgs/absolutes/squirrel.jpg" alt="" />
+				</div>
+				<div class="pcs-content">
+					<h1 class="pcs-title">Thú có vú</h1>
+					<p class="pcs-text">
+						Lớp Thú còn được gọi là động vật có vú hoặc động vật hữu
+						nhũ, là một nhánh động vật có màng ối nội nhiệt được
+						phân biệt với chim bởi sự xuất hiện của lông mao, ba
+						xương tai giữa, tuyến vú, và vỏ não mới . Não bộ điều
+						chỉnh thân nhiệt và hệ tuần hoàn, bao gồm cả tim bốn
+						ngăn. Lớp Thú bao gồm các động vật lớn nhất còn sinh tồn
+						, cũng như những động vật thông minh nhất – như voi, vài
+						loài linh trưởng và cá voi. Kích thước cơ thể động vật
+						có vú dao động từ 30–40 mm tới 33 mét (108 ft).
+						<br />
+						Đặc điểm của lớp: Là động vật có xương sống có tổ chức
+						cao nhất, lông mao , răng phân hóa răng cửa, răng nanh,
+						răng hàm , tim 4 ngăn, 2 vòng tuần hoàn , bộ não phát
+						triển thể hiện rõ ở bán cầu não và tiểu não , thai sinh
+						, nuôi con bằng sữa mẹ , là động vật hằng nhiệt.
+						<br />Ví dụ: Chó, mèo,...
+					</p>
+					<button class="view-more">Xem Thêm...</button>
+					<button class="pcs-explore">Tìm hiểu</button>
+				</div>
+			</div>
+			<div class="favorite-wrapper">
+				<h1>ĐƯỢC YÊU THÍCH</h1>
+				<div
+					id="favorite-carousel"
+					class="carousel slide"
+					data-bs-ride="carousel"
+					data-bs-touch="true"
+				>
+					<div class="carousel-indicators">
+						<button
+							type="button"
+							data-bs-target="#favorite-carousel"
+							data-bs-slide-to="0"
+							class="active"
+							aria-current="true"
+							aria-label="Slide 1"
+						></button>
+						<button
+							type="button"
+							data-bs-target="#favorite-carousel"
+							data-bs-slide-to="1"
+							aria-label="Slide 2"
+						></button>
+						<button
+							type="button"
+							data-bs-target="#favorite-carousel"
+							data-bs-slide-to="2"
+							aria-label="Slide 3"
+						></button>
+						<button
+							type="button"
+							data-bs-target="#favorite-carousel"
+							data-bs-slide-to="3"
+							aria-label="Slide 4"
+						></button>
+						<button
+							type="button"
+							data-bs-target="#favorite-carousel"
+							data-bs-slide-to="4"
+							aria-label="Slide 5"
+						></button>
+					</div>
+					<div class="carousel-inner">
+						<div class="carousel-item active">
+							<a href="#" class="favorite-link"
+								><img
+									src="/home/imgs/absolutes/beetle.png"
+									alt=""
+								/>
+								<div class="favorite-link--hover">
+									<span class="material-symbols-outlined">
+										visibility
+									</span>
+								</div>
+							</a>
+							<div class="carousel-caption d-none d-md-block">
+								<h5 class="fo-sz-48">First slide label</h5>
+								<p>
+									Some representative placeholder content for
+									the first slide.
+								</p>
+							</div>
+						</div>
+						<div class="carousel-item">
+							<a href="#" class="favorite-link"
+								><img
+									src="/home/imgs/absolutes/chameleon.png"
+									alt=""
+								/>
+								<div class="favorite-link--hover">
+									<span class="material-symbols-outlined">
+										visibility
+									</span>
+								</div>
+							</a>
+						</div>
+						<div class="carousel-item">
+							<a href="#" class="favorite-link"
+								><img
+									src="/home/imgs/absolutes/frog.jpg"
+									alt=""
+								/>
+								<div class="favorite-link--hover">
+									<span class="material-symbols-outlined">
+										visibility
+									</span>
+								</div>
+							</a>
+						</div>
+						<div class="carousel-item">
+							<a href="#" class="favorite-link"
+								><img
+									src="/home/imgs/absolutes/snake.jpg"
+									alt=""
+								/>
+								<div class="favorite-link--hover">
+									<span class="material-symbols-outlined">
+										visibility
+									</span>
+								</div>
+							</a>
+						</div>
+						<div class="carousel-item">
+							<a href="#" class="favorite-link"
+								><img
+									src="/home/imgs/absolutes/squirrel.jpg"
+									alt=""
+								/>
+								<div class="favorite-link--hover">
+									<span class="material-symbols-outlined">
+										visibility
+									</span>
+								</div>
+							</a>
+						</div>
+					</div>
+					<button
+						class="carousel-control-prev"
+						type="button"
+						data-bs-target="#favorite-carousel"
+						data-bs-slide="prev"
+					>
+						<span
+							class="carousel-control-prev-icon"
+							aria-hidden="true"
+						></span>
+						<span class="visually-hidden">Previous</span>
+					</button>
+					<button
+						class="carousel-control-next"
+						type="button"
+						data-bs-target="#favorite-carousel"
+						data-bs-slide="next"
+					>
+						<span
+							class="carousel-control-next-icon"
+							aria-hidden="true"
+						></span>
+						<span class="visually-hidden">Next</span>
+					</button>
+				</div>
+			</div>
+			<div class="feedback-wrapper">
+				<h1>ĐÁNH GIÁ</h1>
+				<div class="my-carousel-wrapper">
+					<span class="left-arrow material-symbols-outlined">
+						arrow_back_ios
+					</span>
+					<ul class="my-carousel">
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/chatdemo.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/absolutes/beetle.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/chatdemo.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/absolutes/beetle.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/chatdemo.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+						<div class="my-carousel-item">
+							<img
+								src="/home/imgs/absolutes/beetle.png"
+								alt=""
+								draggable="false"
+							/>
+						</div>
+					</ul>
+					<span class="right-arrow material-symbols-outlined">
+						arrow_forward_ios
+					</span>
+				</div>
+			</div>
+			<div class="founder-wrapper">
+				<h1>THÔNG TIN</h1>
+				<video
+					src="./imgs/absolutes/founder-bg-vid.mp4"
+					autoplay
+					loop
+					muted
+				></video>
+				<ul class="founder-list">
+					<li class="founder-item">
+						<div class="item__img">
+							<img
+								src="./imgs/absolutes/founder-avt.jpg"
+								alt=""
+							/>
+						</div>
+						<p class="item__position">Sáng Lập</p>
+						<h3 class="item__name">Đào Gia Bảo</h3>
+						<ul class="item__link-list">
+							<li class="item__link-item">
+								<a
+									href="https://www.facebook.com/"
+									style="color: #4267b2"
+									><i class="fa-brands fa-facebook-f"></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="javascript:void(0)"
+									style="color: #06c755"
+									onclick="alert('0969127921')"
+									><i
+										class="fa-solid fa-mobile-screen-button"
+									></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="https://www.youtube.com/"
+									style="color: #c4302b"
+									><i class="fa-brands fa-youtube"></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="https://www.tiktok.com/"
+									style="color: black"
+									><i class="fa-brands fa-tiktok"></i
+								></a>
+							</li>
+						</ul>
+					</li>
+					<li class="founder-item">
+						<div class="item__img">
+							<img
+								src="./imgs/absolutes/co-founder-avt.jpg"
+								alt=""
+							/>
+						</div>
+						<p class="item__position">Đồng Sáng Lập</p>
+						<h3 class="item__name">Phạm Ngọc Thiên Ân</h3>
+						<ul class="item__link-list">
+							<li class="item__link-item">
+								<a
+									href="https://www.facebook.com/"
+									style="color: #4267b2"
+									><i class="fa-brands fa-facebook-f"></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="javascript:void(0)"
+									style="color: #06c755"
+									onclick="alert('0969127921')"
+									><i
+										class="fa-solid fa-mobile-screen-button"
+									></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="https://www.youtube.com/"
+									style="color: #c4302b"
+									><i class="fa-brands fa-youtube"></i
+								></a>
+							</li>
+							<li class="item__link-item">
+								<a
+									href="https://www.tiktok.com/"
+									style="color: black"
+									><i class="fa-brands fa-tiktok"></i
+								></a>
+							</li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div class="certificate-wrapper">
+				<h1>CHỨNG CHỈ</h1>
+				<img src="./imgs/absolutes/certificate.png" alt="" />
+			</div>
+		</div>
+
+		<footer class="footer">
+			<ul class="navmenu-list">
+				<li class="navmenu-item"><a href="">Thú cưng</a></li>
+				<li class="navmenu-item"><a href="">Thức ăn</a></li>
+				<li class="navmenu-item"><a href="">Y tế</a></li>
+				<li class="navmenu-item"><a href="">Phụ kiện</a></li>
+				<li class="navmenu-item"><a href="">Hướng dẫn</a></li>
+			</ul>
+			<ul class="hot-pet-list">
+				<li class="hot-pet-item"><a href="">Chó</a></li>
+				<li class="hot-pet-item"><a href="">Mèo</a></li>
+				<li class="hot-pet-item"><a href="">Thỏ</a></li>
+				<li class="hot-pet-item"><a href="">Rùa</a></li>
+			</ul>
+			<ul class="pp-tou-list">
+				<li class="pp-tou-item">
+					<a href="https://policies.google.com/privacy?hl=vi"
+						>Chính sách bảo mật</a
+					>
+				</li>
+				<li class="pp-tou-item">
+					<a href="https://policies.google.com/terms?hl=vi"
+						>Điều khoản sử dụng</a
+					>
+				</li>
+			</ul>
+			<div class="contact-wrapper">
+				<p>
+					<i class="fa-regular fa-envelope-open"></i>
+					connecttarenow@gmail.com
+				</p>
+				<p><i class="fa-solid fa-fax"></i> 123 4567</p>
+				<p>
+					<i class="fa-solid fa-location-dot"></i> 470, đường Trần Đại
+					Nghĩa, phường Hoà Quý, Đà Nẵng
+				</p>
+				<ul class="sn-list">
+					<li class="sn-item">
+						<a href="https://www.facebook.com/"
+							><i class="fa-brands fa-facebook-f"></i
+						></a>
+					</li>
+					<li class="sn-item">
+						<a href="https://www.instagram.com/"
+							><i class="fa-brands fa-instagram"></i
+						></a>
+					</li>
+					<li class="sn-item">
+						<a href="https://twitter.com/"
+							><i class="fa-brands fa-twitter"></i
+						></a>
+					</li>
+					<li class="sn-item">
+						<a href="https://www.reddit.com/"
+							><i class="fa-brands fa-reddit-alien"></i
+						></a>
+					</li>
+					<li class="sn-item">
+						<a href="https://www.pinterest.com/"
+							><i class="fa-brands fa-pinterest-p"></i
+						></a>
+					</li>
+				</ul>
+			</div>
+			<div class="map">
+				<iframe
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15342.382949192348!2d108.24962605!3d15.982474249999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3142108997dc971f%3A0x1295cb3d313469c9!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBDw7RuZyBuZ2jhu4cgVGjDtG5nIHRpbiB2w6AgVHJ1eeG7gW4gdGjDtG5nIFZp4buHdCAtIEjDoG4!5e0!3m2!1svi!2s!4v1685985272187!5m2!1svi!2s"
+					style="border: 0"
+					allowfullscreen=""
+					loading="lazy"
+					referrerpolicy="no-referrer-when-downgrade"
+				></iframe>
+			</div>
+			<form action="" class="subscribe-form">
+				<label for="email-input"
+					>Đăng ký để nhận thông báo mới nhất</label
+				>
+				<div>
+					<input
+						type="email"
+						name="email-input"
+						placeholder="Email..."
+					/>
+					<input
+						type="submit"
+						onclick="alert('Đăng ký thành công')"
+						value="Đăng ký"
+					/>
+				</div>
+			</form>
+			<p class="copyright">Sản phẩm được xây dựng bởi đội ngũ TARE</p>
+		</footer>
+		<div class="html-margin-bottom"></div>
+		<script src="/component/navbar/navbar.js"></script>
+		<script src="/component/footer/footer.js"></script>
+		<script type="module" src="./home.js"></script>
+		<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+		<script>
+			AOS.init();
+		</script>
+	</body>
+</html>

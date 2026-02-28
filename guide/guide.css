@@ -1,0 +1,259 @@
+/* body wrapper */
+.cart,
+.searchbar {
+	display: none;
+}
+h1 {
+	text-align: center;
+}
+h2 {
+	color: #333;
+}
+p {
+	line-height: 1.5;
+}
+.section {
+	margin-bottom: 30px;
+}
+.section-title {
+	font-size: 24px;
+	margin-bottom: 10px;
+}
+.section-content {
+	font-size: 18px;
+}
+/* box popup */
+#popup-overlay {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(34, 24, 24, 0.5);
+	z-index: 9999;
+}
+
+#popup-content {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background-color: #fff;
+	padding: 70px;
+	width: 1500px; /* Kích thước box popup lớn hơn */
+	max-width: 90%;
+	text-align: center;
+	overflow: auto;
+	max-height: 80vh;
+	border-radius: 10px; /* Border radius cho box popup */
+}
+
+#popup-btn {
+	background-color: #21a239;
+	color: #fff;
+	border: none;
+	padding: 10px 20px;
+	cursor: pointer;
+	border-radius: 5px; /* Border radius cho nút */
+}
+
+#popup-btn:hover {
+	opacity: 0.8;
+}
+#close-btn {
+	background-color: #18aba6;
+	color: white;
+	border-radius: 5px;
+	cursor: pointer;
+}
+#close-btn:hover {
+	opacity: 0.8;
+}
+.popup {
+	display: none;
+	position: fixed;
+	z-index: 1;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto;
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+.popup-content {
+	background-color: #fefefe;
+	margin: 15% auto;
+	padding: 20px;
+	border: 1px solid #888;
+	width: 50%;
+}
+
+.close {
+	color: #aaa;
+	float: right;
+	font-size: 28px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+	color: #000;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+/* các section */
+h1 {
+	font-size: 50px;
+	text-transform: uppercase;
+}
+#popup-content h1 {
+	color: red;
+}
+.container {
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.container > h2 {
+	font-size: 30px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+hr {
+	clear: both;
+	border: none;
+	border-top: 3px solid #0e0e0e;
+	margin: 10px 10px;
+}
+.dog img {
+	width: 30%;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+	float: left; /* Thêm thuộc tính float để hình ảnh nằm bên trái */
+	margin-right: 20px; /* Khoảng cách giữa hình ảnh và chữ */
+}
+
+.cat img,
+.snail img,
+.mouse img,
+.Hedgehog img,
+.frog img,
+.beetle img,
+.turtle img,
+.croc img,
+.spider img,
+.squirrel img,
+.pig img {
+	width: 50%;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+	float: left; /* Thêm thuộc tính float để hình ảnh nằm bên trái */
+	margin-right: 20px; /* Khoảng cách giữa hình ảnh và chữ */
+}
+
+.dog,
+.cat,
+.snail,
+.mouse,
+.frog,
+.beetle,
+.turtle,
+.croc,
+.spider,
+.squirrel,
+.pig {
+	padding: 20px 0;
+	text-align: center;
+}
+
+.dog h2,
+.cat h2,
+.snail h2,
+.mouse h2,
+.Hedgehog h2,
+.frog h2,
+.beetle h2,
+.turtle h2,
+.croc h2,
+.spider h2,
+.squirrel h2,
+.pig h2 {
+	margin-bottom: 20px;
+	font-size: 24px;
+	color: #333;
+}
+
+.dog,
+.cat,
+.snail,
+.mouse,
+.Hedgehog,
+.frog,
+.beetle,
+.turtle,
+.croc,
+.spider,
+.squirrel,
+.pig {
+	padding: 20px 0;
+	text-align: center;
+}
+
+.dog p,
+.cat p,
+.snail p,
+.mouse p,
+.Hedgehog p,
+.frog p,
+.beetle p,
+.turtle p,
+.croc p,
+.spider p,
+.squirrel p,
+.pig p {
+	color: #666;
+	font-size: 16px;
+	text-align: left; /* Căn lề chữ sang trái */
+}
+
+.dog .btn,
+.cat .btn,
+.snail .btn,
+.mouse .btn,
+.Hedgehog.btn,
+.frog .btn,
+.beetle .btn,
+.turtle .btn,
+.croc .btn,
+.spider .btn,
+.squirrel .btn,
+.pig .btn {
+	display: inline-block;
+	padding: 10px 20px;
+	background-color: #333;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 5px;
+	/* transition: background-color 0.3s ease;*/
+}
+
+.dog .btn:hover,
+.cat .btn:hover,
+.snail .btn:hover,
+.mouse .btn:hover,
+.Hedgehog .btn:hover,
+.frog .btn:hover,
+.beetle .btn:hover,
+.turtle .btn:hover,
+.croc .btn:hover,
+.spider .btn:hover,
+.squirrel .btn:hover,
+.pig .btn:hover {
+	background-color: #ad7a7a;
+}

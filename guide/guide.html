@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>TARE Guide</title>
+		<link
+			rel="icon"
+			type="image/x-icon"
+			href="/logos/circle-shape/svg/favicon.ico"
+		/>
+
+		<link
+			rel="stylesheet"
+			href="https://meyerweb.com/eric/tools/css/reset/reset200802.css"
+		/>
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ"
+			crossorigin="anonymous"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,200,0,0"
+		/>
+		<script
+			src="https://kit.fontawesome.com/b63f03b96d.js"
+			crossorigin="anonymous"
+		></script>
+		<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;500;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/component/navbar/navbar.css" />
+		<link rel="stylesheet" href="/component/cart/cart.css" />
+		<link rel="stylesheet" href="/component/footer/footer.css" />
+		<link rel="stylesheet" href="/pet/pet.css" />
+		<link rel="stylesheet" href="/pet/responsive.css" />
+		<link rel="stylesheet" href="./guide.css" />
+	</head>
+	<body>
+		<img
+			src="banner-guide.jpg"
+			alt=""
+			class="banner"
+		/>
+		<nav class="navbar">
+			<a href="/home/home.html">
+				<img
+					src="/logos/line-shape/png/logo-no-background.png"
+					alt=""
+					id="navbar-logo"
+				/>
+			</a>
+			<div>
+				<button class="nav-icon">
+					<span class="material-symbols-outlined"> menu </span>
+				</button>
+				<ul class="navbar-list">
+					<li class="navbar-item">
+						<a href="/home/home.html">Trang chủ</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/pet/pet.html">Thú cưng</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/food/food.html">Thức ăn</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/medical/medical.html">Y tế</a>
+					</li>
+					<li class="navbar-item">
+						<a href="/accessory/accessory.html">Phụ kiện</a>
+					</li>
+					<li class="navbar-item">
+						<a
+							href=""
+							style="
+								color: var(--primary-color);
+								border-top: 2px solid var(--primary-color);
+							"
+							>Hướng dẫn</a
+						>
+					</li>
+					<div class="navbar-list-after"></div>
+				</ul>
+				<div class="cart">
+					<button class="cart-icon">
+						<span class="material-symbols-outlined">
+							shopping_bag
+						</span>
+					</button>
+					<span class="cart-number">0</span>
+				</div>
+				<div class="searchbar">
+					<button class="search-icon--minimized">
+						<span class="material-symbols-outlined"> search </span>
+					</button>
+					<div class="search-popup">
+						<input
+							type="text"
+							name="search-field"
+							id="search-field"
+							placeholder="Search..."
+							autocomplete="off"
+						/>
+						<button class="clear-icon">
+							<span class="material-symbols-outlined">
+								close
+							</span>
+						</button>
+						<button class="search-icon--maximized">
+							<span class="material-symbols-outlined">
+								search
+							</span>
+						</button>
+					</div>
+					<div class="search-after"></div>
+				</div>
+			</div>
+		</nav>
+		<div class="cart-popup">
+			<div class="cart-header">
+				<h1 class="cart__title">GIỎ HÀNG</h1>
+				<p class="cart__total-amount">0 sản phẩm</p>
+				<button class="cart-close">
+					<span class="material-symbols-outlined"> close </span>
+				</button>
+			</div>
+			<div class="bn-wrapper">
+				<img
+					src="/home/imgs/absolutes/snake.jpg"
+					alt=""
+					class="bn-img"
+				/>
+				<div class="bn-content">
+					<h2 class="bn-name">Mèo Anh Lông Ngắn</h2>
+					<p class="bn-region">China</p>
+					<h3 class="bn-price">12.000.000</h3>
+					<div class="bn-quantity">
+						<button class="bn-down">
+							<span class="material-symbols-outlined">
+								remove
+							</span>
+						</button>
+						<input
+							type="number"
+							name="bn-display"
+							min="1"
+							max="99"
+							value="1"
+						/>
+						<button class="bn-up">
+							<span class="material-symbols-outlined"> add </span>
+						</button>
+					</div>
+					<p class="bn-description">
+						Chào mừng đến với TARE - nơi bạn tìm thấy những sản phẩm
+						thú cưng sống trên cạn và dễ nuôi. Chúng tôi cam kết
+						mang đến cho bạn những sản phẩm chất lượng và đáng tin
+						cậy để tạo nên một môi trường hạnh phúc cho thú cưng của
+						bạn. Ghé thăm website của chúng tôi ngay hôm nay và khám
+						phá sự đa dạng của chúng tôi! Chào mừng đến với TARE -
+						nơi bạn tìm thấy những sản phẩm thú cưng sống trên cạn
+						và dễ nuôi. Chúng tôi cam kết mang đến cho bạn những sản
+						phẩm chất lượng và đáng tin cậy để tạo nên một môi
+						trường hạnh phúc cho thú cưng của bạn. Ghé thăm website
+						của chúng tôi ngay hôm nay và khám phá sự đa dạng của
+						chúng tôi! Chào mừng đến với TARE - nơi bạn tìm thấy
+						những sản phẩm thú cưng sống trên cạn và dễ nuôi. Chúng
+						tôi cam kết mang đến cho bạn những sản phẩm chất lượng
+						và đáng tin cậy để tạo nên một môi trường hạnh phúc cho
+						thú cưng của bạn. Ghé thăm website của chúng tôi ngay
+						hôm nay và khám phá sự đa dạng của chúng tôi!Chào mừng
+						đến với TARE - nơi bạn tìm thấy những sản phẩm thú cưng
+						sống trên cạn và dễ nuôi. Chúng tôi cam kết mang đến cho
+						bạn những sản phẩm chất lượng và đáng tin cậy để tạo nên
+						một môi trường hạnh phúc cho thú cưng của bạn. Ghé thăm
+						website của chúng tôi ngay hôm nay và khám phá sự đa
+						dạng của chúng tôi!
+					</p>
+				</div>
+			</div>
+			<ul class="cart__list"></ul>
+			<form class="info-form">
+				<label for="name-input">Họ và Tên</label
+				><input type="text" name="name-input" required />
+
+				<label for="phone-input">Số điện thoại</label
+				><input type="number" name="phone-input" required />
+
+				<label for="address-select">Tỉnh thành</label
+				><select name="address-select"></select>
+
+				<label for="address-input">Địa chỉ cụ thể</label
+				><input type="text" name="address-input" required />
+			</form>
+			<div class="buy-successfully">
+				<div class="success-wrapper">
+					<span class="material-symbols-outlined"> task_alt </span>
+				</div>
+				<h3>ĐẶT HÀNG THÀNH CÔNG</h3>
+			</div>
+			<div class="cart-footer">
+				<div class="cart__price">
+					<span class="cart__ship-cost">Phí vận chuyển: 0</span>
+					<span class="cart__total-price" aria-valuenow="0"
+						>Tổng: 0 VNĐ</span
+					>
+				</div>
+				<button class="cart-buy-button" value="list">MUA NGAY</button>
+			</div>
+		</div>
+		<div class="wrapper">
+			<div id="current-navigation">
+				<h1>Phụ kiện</h1>
+			</div>
+			<div class="body-wrapper">
+				<!-- start code here -->
+				<button id="popup-btn">Xem lưu ý chăm sóc thú cưng</button>
+				<div id="popup-overlay">
+					<div id="popup-content">
+						<h1>NHỮNG LƯU Ý KHI NUÔI THÚ CƯNG</h1>
+						<div class="section">
+							<h2 class="section-title">
+								1. Lựa chọn thú cưng phù hợp
+							</h2>
+							<p class="section-content">
+								Đầu tiên, hãy đảm bảo bạn lựa chọn thú cưng phù
+								hợp với môi trường sống và khả năng chăm sóc của
+								bạn. Nếu bạn sống trong căn hộ nhỏ, một con chó
+								nhỏ hoặc mèo có thể là lựa chọn tốt. Nếu bạn có
+								nhiều không gian và thời gian, bạn có thể xem
+								xét nuôi một con chó lớn hoặc một con thú cưng
+								khác.
+							</p>
+						</div>
+						<!--  section -->
+
+						<div class="section">
+							<h2 class="section-title">
+								2. Cung cấp chế độ ăn uống và chăm sóc sức khỏe
+							</h2>
+							<p class="section-content">
+								Thú cưng của bạn cần được cung cấp chế độ ăn
+								uống phù hợp. Hãy tham khảo các hướng dẫn về
+								thức ăn và cách chăm sóc sức khỏe cho từng loại
+								thú cưng cụ thể.
+							</p>
+						</div>
+						<!--  section -->
+
+						<div class="section">
+							<h2 class="section-title">
+								3. Cung cấp môi trường sống thoải mái
+							</h2>
+							<p class="section-content">
+								Đảm bảo thú cưng của bạn có một môi trường sống
+								thoải mái và an toàn. Hãy cung cấp cho chúng một
+								chỗ ở ấm cúng, chỗ ngủ thoải mái và không gian
+								vui chơi. Hãy đảm bảo sạch sẽ và giữ vệ sinh cho
+								môi trường sống của thú cưng.
+							</p>
+						</div>
+						<!-- section -->
+
+						<div class="section">
+							<h2 class="section-title">
+								4. Đào tạo và tương tác với thú cưng
+							</h2>
+							<p class="section-content">
+								Đào tạo thú cưng là một phần quan trọng để tạo
+								ra một mối quan hệ tốt và tăng cường kỹ năng
+								sống cho thú cưng. Hãy dành thời gian để huấn
+								luyện và tương tác với thú cưng của bạn, dùng
+								lời khen và kỷ luật tích cực. Điều này giúp thú
+								cưng hiểu rõ các quy tắc và hành vi mong muốn từ
+								phía bạn.
+							</p>
+						</div>
+						<!-- section -->
+
+						<div class="section">
+							<h2 class="section-title">
+								5. Duy trì lịch đến bác sĩ thú y định kỳ
+							</h2>
+							<p class="section-content">
+								Việc đưa thú cưng đến bác sĩ thú y định kỳ rất
+								quan trọng để đảm bảo sức khỏe và phát hiện sớm
+								các vấn đề sức khỏe. Hãy tuân thủ lịch trình
+								tiêm phòng, kiểm tra sức khỏe và các chỉ định từ
+								bác sĩ thú y. Điều này giúp đảm bảo rằng thú
+								cưng của bạn luôn ở trạng thái tốt nhất và tránh
+								được các vấn đề sức khỏe nghiêm trọng.
+							</p>
+						</div>
+						<!-- section -->
+						<button id="close-btn">ĐÃ HIỂU</button>
+					</div>
+					<!-- popup-content -->
+				</div>
+				<!-- popup-overlay -->
+
+				<h1>CÁCH CHĂM SÓC THÚ CƯNG</h1>
+				<section class="dog">
+					<div class="container">
+						<h2>Cách chăm sóc Chó</h2>
+						<hr />
+						<img src="anh-cho-husky-ngao.jpg" alt="" />
+						<div>
+							<p>
+								∘ Cho chó ăn đủ và đúng dinh dưỡng, tuân thủ
+								lịch trình ăn uống. <br />
+								∘ Cung cấp nước sạch và luôn có sẵn. <br />
+								∘ Vệ sinh và chải lông thường xuyên để giữ cho
+								lông chó thật sạch sẽ và không bị rối. <br />
+								∘ Điều chỉnh việc tắm cho chó phù hợp tùy vào
+								thời tiết(không nên tắm cho chó vào thời tiết
+								quá lạnh),tùy vào loại lông và các hoạt động
+								ngoài trời của chúng... <br />
+								∘ Đưa chó đi vệ sinh đúng nơi quy định và dọn
+								dẹp cho nó. <br />
+								∘ Đảm bảo chó được tiêm phòng đầy đủ và được đi
+								khám định kỳ bởi bác sĩ thú y. <br />
+							</p>
+							<hr />
+						</div>
+					</div>
+					<!-- container -->
+				</section>
+				<!-- dog -->
+				<section class="cat">
+					<div class="container">
+						<h2>Cách chăm sóc Mèo</h2>
+						<hr />
+						<img src="cach-chai-long-meo.jpg" alt="" />
+						<div>
+							<p>
+								∘ Đảm bảo thức ăn chất lượng cao và nước sạch.
+								<br />
+								∘ Làm vệ sinh hộp cát hằng ngày và thay cát mới
+								định kỳ. <br />
+								∘ Chải lông mèo thường xuyên để giảm rụng lông
+								và tình trạng búi lông. <br />
+								∘ Cắt móng mèo định kỳ và kiểm tra sức khỏe răng
+								miệng cho mèo. <br />
+								∘ Tiêm phòng đầy đủ và đưa mèo đi khám bác sĩ
+								thú y định kỳ để kiểm tra sức khỏe. <br />
+								∘ Cung cấp đồ chơi và tương tác với mèo hàng
+								ngày.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- cat -->
+				<section class="snail">
+					<div class="container">
+						<h2>Cách chăm sóc Ốc</h2>
+						<hr />
+						<img src="hinh-anh-oc-sen-dep-1920x1280.jpg" alt="" />
+						<div>
+							<p>
+								∘ Đảm bảo bể chứa ốc của bạn đủ lớn để chúng đủ
+								không gian để di chuyển và sinh hoạt. <br />
+								∘ Đặt các vật liệu tự nhiên như đá,gỗ,cát trong
+								hồ để tạo môi trường sống tự nhiên. <br />
+								∘ Cung cấp thức ăn phù hợp cho từng loại
+								ốc(tảo,rau xanh,thức ăn viên,thức ăn tự
+								nhiên,....).<br />
+								∘ Kiểm tra nhiệt độ và làm sạch hồ chứa,máy
+								bơm,máy tạo bọt khí.... <br />
+								∘ Nếu bạn phát hiện ốc có dấu hiện khác thường
+								hãy đưa đến bác sĩ thú y hoặc chuyên gia để hổ
+								trợ và điều trị kịp thời.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- snail -->
+				<section class="mouse">
+					<div class="container">
+						<h2>Cách chăm sóc Chuột</h2>
+						<hr />
+						<img src="cham-chuot.jpg" alt="" />
+						<div>
+							<p>
+								∘ Cung cấp lồng rộng đủ, lót lồng bằng vật liệu
+								hấp thụ chất thải. <br />
+								∘ Cung cấp thức ăn chuyên dụng cho tùy loài
+								chuột và bổ sung rau sống và trái cây tươi.
+								<br />
+								∘ Duy trì sạch sẽ lồng và thay đổi lót lồng định
+								kỳ, loại bỏ phân và thức ăn thừa. <br />
+								∘ Chuột cần được tương tác và chơi đùa để giữ
+								cho chúng khỏe mạnh và không tạo ra căng
+								thẳng.<br />
+								∘ Theo dõi sức khỏe, đưa chúng đến bác sĩ thú y
+								định kỳ. <br />
+								∘ Cung cấp đồ chơi để chuột đỡ căng thẳng.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- mouse -->
+				<section class="Hedgehog">
+					<div class="container">
+						<h2>Cách chăm sóc Nhím</h2>
+						<hr />
+						<img src="con-nhim-so-may-e1606796037766.jpg" alt="" />
+						<div>
+							<p>
+								∘ Cung cấp môi trường sống thoải mái và an toàn
+								cho nhím, bao gồm chuồng hoặc lồng riêng biệt.
+								<br />
+								∘ Đảm bảo cung cấp chế độ ăn uống đúng dinh
+								dưỡng,thức ăn chứa các chất dinh dưỡng cần thiết
+								như thức ăn hỗn hợp và rau quả tươi. <br />
+								∘ Duy trì vệ sinh lồng nhím,các vật dụng hàng
+								ngày.<br />
+								∘ Chăm sóc về vệ sinh bằng cách tắm nhím định kỳ
+								để giữ lông sạch sẽ và loại bỏ bụi bẩn. <br />
+								∘ Đưa nhím đến bác sĩ tú y định kỳ để tiêm phòng
+								và kiểm tra sức khỏe. <br />
+								∘ Dành thời gian tương tác và chơi cùng nhím để
+								tạo mối quan hệ gắn bó và giúp nhím tập thể dục.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- Hedgehog -->
+				<section class="frog">
+					<div class="container">
+						<h2>Cách chăm sóc Ếch</h2>
+						<hr />
+						<img
+							src="3-chu-ech-con-cute-de-thuong-1024x725.jpg"
+							alt=""
+						/>
+						<div>
+							<p>
+								∘ Đảm bảo hồ cá hoặc bể nuôi phù hợp với kích
+								thước ếch và duy trì nhiệt độ và độ ẩm phù hợp.
+								<br />
+								∘ Cung cấp chế độ ăn uống đa dạng với côn trùng,
+								giun đất và thức ăn sống khác. <br />
+								∘ Dọn sạch môi trường sống và thay nước định
+								kỳ.<br />
+								∘ Theo dõi sự phát triển và sức khỏe của ếch, và
+								đưa ếch đến bác sĩ thú y nếu có dấu hiệu bất
+								thường. <br />
+								∘ Cung cấp các yếu tố tự nhiên như cây cối, đá,
+								hoặc cành củ để ếch có nơi trú ẩn. <br />
+								∘ Dành thời gian tương tác và cho ếch tham gia
+								vào hoạt động chơi đùa nhẹ nhàng.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- frog -->
+				<section class="beetle">
+					<div class="container">
+						<h2>Cách chăm sóc Bọ Cánh Cứng</h2>
+						<hr />
+						<img src="cac-loai-bo-canh-cung-viet-nam.jpg" alt="" />
+						<div>
+							<p>
+								∘ Chuẩn bị một môi trường sống rộng rãi và
+								thoáng mát cho bọ cánh cứng. <br />
+								∘ Cung cấp thức ăn phù hợp : trái cây, rau củ,
+								mạch nha hoặc thức ăn chuyên dụng cho bọ cánh
+								cứng. <br />
+								∘ Luôn chuẩn bị nước sạch có sẵn.<br />
+								∘ Dọn dẹp môi trường sống và làm sạch chuồng
+								thường xuyên để ngăn ngừa tình trạng bẩn thỉu và
+								bệnh tật. <br />
+								∘ Thường xuyên theo dõi sức khỏe và hành vi của
+								bọ cánh cứng . <br />
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- beetle -->
+				<section class="turtle">
+					<div class="container">
+						<h2>Cách chăm sóc Rùa</h2>
+						<hr />
+						<img
+							src="anh-rua-con-va-rau-xanh_091806527.jpg"
+							alt=""
+						/>
+						<div>
+							<p>
+								∘ Cung cấp hồ cá đủ lớn và nền đáy tạo môi
+								trường sống tự nhiên cho rùa. <br />
+								∘ Duy trì nhiệt độ và cung cấp ánh sáng phù hợp
+								. <br />
+								∘ Cung cấp chế độ ăn giàu chất dinh dưỡng gồm
+								rau xanh, thức ăn động vật và thức ăn hỗn
+								hợp.<br />
+								∘ Cung cấp nơi trú ẩn và khu vực để rùa có thể
+								tiếp xúc với ánh sáng mặt trời. <br />
+								∘ Theo dõi tình trạng sức khỏe của rùa. <br />
+								∘ Tìm hiểu về loài rùa bạn nuôi để hiểu rõ yêu
+								cầu và quy định nuôi cấy cụ thể cho loài đó.
+								<br />
+								∘ Thay nước định kỳ và duy trì loại bỏ chất
+								thải. <br />
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- turtle -->
+				<section class="croc">
+					<div class="container">
+						<h2>Cách chăm sóc Cá Sấu</h2>
+						<hr />
+						<img src="croc.jpg" alt="" />
+						<div>
+							<p>
+								∘ Đảm bảo bạn có quyền và tuân thủ các quy định
+								pháp luật việc nuôi cá sấu trong khu vực của
+								bạn. <br />
+								∘ Chuẩn bị một hồ rộng đủ và có cấu trúc phù
+								hợp. <br />
+								∘ Đảm bảo nhiệt độ và ánh sáng trong hồ được
+								điều chỉnh phù hợp.<br />
+								∘ Cung cấp thức ăn phù hợp như cá sống, thịt gia
+								cầm. Đảm bảo chế độ ăn đủ và cân đối. <br />
+								∘ Xây dựng hàng rào an toàn để ngăn chặn cá sấu
+								trốn thoát. <br />
+								∘ Đưa cá sấu đến bác sĩ thú y định kỳ và đảm bảo
+								vệ sinh sạch sẽ trong hồ. <br />
+								∘ Nghiên cứu và tìm hiểu về cá sấu hỏa tiển để
+								chăm sóc tốt hơn. <br />
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- croc -->
+				<section class="spider">
+					<div class="container">
+						<h2>Cách chăm sóc Nhện</h2>
+						<hr />
+						<img src="spider.jpg" alt="" />
+						<div>
+							<p>
+								∘ Đặt nhện trong một vị trí tối, yên tĩnh và
+								thoáng mát. <br />
+								∘ Cho nhện ăn thức ăn phù hợp như muỗi, ruồi,
+								gián hoặc côn trùng nhỏ khác. <br />
+								∘ Đảm bảo rằng nhện có đủ nước.Có thể phun một
+								ít nước lên tổ hoặc đặt một chén nước nhỏ gần tổ
+								của nhện.<br />
+								∘ Hạn chế can thiệp quá nhiều vào tổ của nhện để
+								đảm bảo sự tự nhiên và thoải mái cho nó. <br />
+								∘ Theo dõi sức khỏe của nhện thường xuyên.
+								<br />
+								∘ Định kỳ làm sạch tổ của nhện để ngăn ngừa sự
+								tích tụ của cặn bẩn và vi khuẩn. <br />
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- spider -->
+				<section class="squirrel">
+					<div class="container">
+						<h2>Cách chăm Sóc</h2>
+						<hr />
+						<img src="squirrel.jpg" alt="" />
+						<div>
+							<p>
+								∘ Đảm bảo rằng chuồng nuôi sóc đủ rộng và có đủ
+								không gian cho hoạt động. <br />
+								∘ Cung cấp thức ăn đa dạng và đầy đủ dinh
+								dưỡng.<br />
+								∘ Bảo đảm sự an toàn và bảo vệ sóc khỏi nguy
+								hiểm bên ngoài. <br />
+								∘ Cung cấp đủ đồ chơi và hoạt động tương tác để
+								giữ sóc khỏe mạnh và tránh stress. <br />
+								∘ Quan sát sức khỏe và thái độ của sóc hàng
+								ngày. <br />
+								∘ Tìm hiểu về hành vi và sinh tồn tự nhiên của
+								sóc để có thể đáp ứng nhu cầu của chúng.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- squirrel -->
+				<section class="pig">
+					<div class="container">
+						<h2>Cách chăm sóc Lợn</h2>
+						<hr />
+						<img src="pig.jpg" alt="" />
+						<div>
+							<p>
+								∘ Chọn lợn con khỏe mạnh và có nguồn gốc đáng
+								tin cậy. <br />
+								∘ Cung cấp không gian thoải mái, đủ ánh sáng và
+								vệ sinh.<br />
+								∘ Đảm bảo chế độ ăn uống đúng cân đối. <br />
+								∘ Giám sát sức khỏe của lợn và đưa ra biện pháp
+								phòng tránh bệnh tật. <br />
+								∘ Vệ sinh chuồng và môi trường sống định kỳ.
+								<br />
+								∘ Ngăn chặn sự xâm nhập của động vật hoang dã và
+								côn trùng gây hại. <br />
+								∘ Tạo điều kiện thuận lợi cho sinh sản và chăm
+								sóc con lợn non. <br />
+								∘ Tuân thủ các quy định pháp luật về nuôi lợn.
+							</p>
+							<hr />
+						</div>
+					</div>
+				</section>
+				<!-- pig -->
+			</div>
+			<footer class="footer">
+				<ul class="navmenu-list">
+					<li class="navmenu-item"><a href="">Thú cưng</a></li>
+					<li class="navmenu-item"><a href="">Thức ăn</a></li>
+					<li class="navmenu-item"><a href="">Y tế</a></li>
+					<li class="navmenu-item"><a href="">Phụ kiện</a></li>
+					<li class="navmenu-item"><a href="">Hướng dẫn</a></li>
+				</ul>
+				<ul class="hot-pet-list">
+					<li class="hot-pet-item"><a href="">Chó</a></li>
+					<li class="hot-pet-item"><a href="">Mèo</a></li>
+					<li class="hot-pet-item"><a href="">Thỏ</a></li>
+					<li class="hot-pet-item"><a href="">Rùa</a></li>
+				</ul>
+				<ul class="pp-tou-list">
+					<li class="pp-tou-item">
+						<a href="https://policies.google.com/privacy?hl=vi"
+							>Chính sách bảo mật</a
+						>
+					</li>
+					<li class="pp-tou-item">
+						<a href="https://policies.google.com/terms?hl=vi"
+							>Điều khoản sử dụng</a
+						>
+					</li>
+				</ul>
+				<div class="contact-wrapper">
+					<p>
+						<i class="fa-regular fa-envelope-open"></i>
+						connecttarenow@gmail.com
+					</p>
+					<p><i class="fa-solid fa-fax"></i> 123 4567</p>
+					<p>
+						<i class="fa-solid fa-location-dot"></i> 470, đường Trần
+						Đại Nghĩa, phường Hoà Quý, Đà Nẵng
+					</p>
+					<ul class="sn-list">
+						<li class="sn-item">
+							<a href="https://www.facebook.com/"
+								><i class="fa-brands fa-facebook-f"></i
+							></a>
+						</li>
+						<li class="sn-item">
+							<a href="https://www.instagram.com/"
+								><i class="fa-brands fa-instagram"></i
+							></a>
+						</li>
+						<li class="sn-item">
+							<a href="https://twitter.com/"
+								><i class="fa-brands fa-twitter"></i
+							></a>
+						</li>
+						<li class="sn-item">
+							<a href="https://www.reddit.com/"
+								><i class="fa-brands fa-reddit-alien"></i
+							></a>
+						</li>
+						<li class="sn-item">
+							<a href="https://www.pinterest.com/"
+								><i class="fa-brands fa-pinterest-p"></i
+							></a>
+						</li>
+					</ul>
+				</div>
+				<div class="map">
+					<iframe
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15342.382949192348!2d108.24962605!3d15.982474249999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3142108997dc971f%3A0x1295cb3d313469c9!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBDw7RuZyBuZ2jhu4cgVGjDtG5nIHRpbiB2w6AgVHJ1eeG7gW4gdGjDtG5nIFZp4buHdCAtIEjDoG4!5e0!3m2!1svi!2s!4v1685985272187!5m2!1svi!2s"
+						style="border: 0"
+						allowfullscreen=""
+						loading="lazy"
+						referrerpolicy="no-referrer-when-downgrade"
+					></iframe>
+				</div>
+				<form action="" class="subscribe-form">
+					<label for="email-input"
+						>Đăng ký để nhận thông báo mới nhất</label
+					>
+					<div>
+						<input
+							type="email"
+							name="email-input"
+							placeholder="Email..."
+						/>
+						<input
+							type="submit"
+							onclick="alert('Đăng ký thành công')"
+							value="Đăng ký"
+						/>
+					</div>
+				</form>
+				<p class="copyright">Sản phẩm được xây dựng bởi đội ngũ TARE</p>
+			</footer>
+			<div class="html-margin-bottom"></div>
+		</div>
+		<script>
+			// box popup
+			document
+				.getElementById('popup-btn')
+				.addEventListener('click', function () {
+					document.getElementById('popup-overlay').style.display =
+						'block';
+				});
+			document
+				.getElementById('popup-overlay')
+				.addEventListener('click', function (event) {
+					if (event.target.id === 'popup-overlay') {
+						this.style.display = 'none';
+					}
+				});
+			document
+				.getElementById('close-btn')
+				.addEventListener('click', function () {
+					document.getElementById('popup-overlay').style.display =
+						'none';
+				});
+		</script>
+		<script src="/component/navbar/navbar.js"></script>
+		<script src="/component/footer/footer.js"></script>
+		<script src="/component/cart/cart.js"></script>
+		<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+		<script>
+			AOS.init();
+		</script>
+	</body>
+</html>
